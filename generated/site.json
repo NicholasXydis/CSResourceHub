@@ -490,7 +490,7 @@
       {
         "id": "docker-cli-cheat-sheet",
         "name": "Docker CLI Cheat Sheet",
-        "url": "https://docs.docker.com/get-started/docker_cheatsheet.pdf",
+        "url": "https://www.docker.com/resources/cli-cheat-sheet",
         "description": "Official Docker quick reference covering the most common Docker CLI commands and workflows.",
         "category": "learning-resources",
         "date_added": "2026-07-01",
@@ -3110,7 +3110,7 @@
       {
         "id": "job-bank-canada",
         "name": "Job Bank Canada",
-        "url": "https://www.jobbank.gc.ca",
+        "url": "https://www.jobbank.gc.ca/home",
         "description": "Government of Canada job board with student, co-op, and internship opportunities.",
         "category": "internships-fellowships",
         "date_added": "2026-07-03",

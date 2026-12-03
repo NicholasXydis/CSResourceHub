@@ -109,8 +109,8 @@ Verification age buckets show how recently resource URLs were checked. They meas
 | meetup.com | 3 |
 | designgurus.io | 3 |
 | figma.com | 2 |
+| docker.com | 2 |
 | roadmap.sh | 2 |
-| aws.amazon.com | 2 |
 
 ## Key Takeaways
 

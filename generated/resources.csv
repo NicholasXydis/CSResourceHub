@@ -121,7 +121,7 @@ fswep,Federal Student Work Experience Program (FSWEP),https://www.canada.ca/en/p
 glassdoor,Glassdoor,https://www.glassdoor.com,"Job platform with internship listings, company reviews, salary data, and interview insights.",internships-fellowships,internship,,,2026-07-03,2026-07-03
 handshake,Handshake,https://joinhandshake.com,University-focused career platform connecting students with internships and entry-level roles.,internships-fellowships,internship,,,2026-07-03,2026-11-01
 indeed,Indeed,https://www.indeed.com,"Global job board with internship listings across technology, finance, government, and startups.",internships-fellowships,internship,,,2026-07-03,2026-07-03
-job-bank-canada,Job Bank Canada,https://www.jobbank.gc.ca,"Government of Canada job board with student, co-op, and internship opportunities.",internships-fellowships,internship,,,2026-07-03,2026-11-01
+job-bank-canada,Job Bank Canada,https://www.jobbank.gc.ca/home,"Government of Canada job board with student, co-op, and internship opportunities.",internships-fellowships,internship,,,2026-07-03,2026-11-01
 levels-fyi-jobs,Levels.fyi Jobs,https://www.levels.fyi/jobs,Technology job board featuring internships with compensation data and software company roles.,internships-fellowships,internship,,,2026-07-03,2026-10-19
 linkedin-jobs,LinkedIn Jobs,https://www.linkedin.com/jobs,Professional network and job platform with internship listings across technology fields.,internships-fellowships,internship,,,2026-07-03,2026-11-01
 simplify-jobs,Simplify Jobs,https://simplify.jobs,"Internship and early-career job platform with resume tools, tracking, and curated tech roles.",internships-fellowships,internship,,,2026-07-03,2026-11-01
@@ -308,7 +308,7 @@ bash-cheat-sheet,Bash Cheat Sheet,https://devhints.io/bash,"Concise Bash command
 cheat-sh,cheat.sh,https://cheat.sh,"Concise cheat sheets and examples for languages, frameworks, and command-line tools.",learning-resources,reference,,,2026-07-02,2026-11-01
 devdocs,DevDocs,https://devdocs.io,Unified documentation search for many programming languages and frameworks.,learning-resources,reference,,,2026-07-02,2026-11-01
 devhints,Devhints,https://devhints.io,"Concise cheat sheets for programming languages, frameworks, Git, Docker, SQL, and developer tools.",learning-resources,reference,,,2026-07-02,2026-11-01
-docker-cli-cheat-sheet,Docker CLI Cheat Sheet,https://docs.docker.com/get-started/docker_cheatsheet.pdf,Official Docker quick reference covering the most common Docker CLI commands and workflows.,learning-resources,reference,,,2026-07-01,2026-11-01
+docker-cli-cheat-sheet,Docker CLI Cheat Sheet,https://www.docker.com/resources/cli-cheat-sheet,Official Docker quick reference covering the most common Docker CLI commands and workflows.,learning-resources,reference,,,2026-07-01,2026-11-01
 git-cheat-sheet,Git Cheat Sheet,https://education.github.com/git-cheat-sheet-education.pdf,Official GitHub one-page reference covering essential Git commands and workflows.,learning-resources,reference,,,2026-07-01,2026-11-01
 http-status-codes,HTTP Status Codes,https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status,MDN reference explaining all standard HTTP response status codes with definitions and usage.,learning-resources,reference,,,2026-07-01,2026-11-01
 linux-command-library,Linux Command Library,https://linuxcommandlibrary.com,"Searchable reference for Linux commands, options, examples, and manual pages.",learning-resources,reference,,,2026-07-02,2026-11-01

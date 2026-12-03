@@ -334,7 +334,7 @@
     {
       "id": "docker-cli-cheat-sheet",
       "name": "Docker CLI Cheat Sheet",
-      "url": "https://docs.docker.com/get-started/docker_cheatsheet.pdf",
+      "url": "https://www.docker.com/resources/cli-cheat-sheet",
       "description": "Official Docker quick reference covering the most common Docker CLI commands and workflows.",
       "category": "learning-resources",
       "date_added": "2026-07-01",

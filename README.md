@@ -342,7 +342,7 @@ Generated files are never edited by hand. `make generate` is deterministic, and 
 | [cheat.sh](https://cheat.sh) | Concise cheat sheets and examples for languages, frameworks, and command-line tools. | Reference |
 | [DevDocs](https://devdocs.io) | Unified documentation search for many programming languages and frameworks. | Reference |
 | [Devhints](https://devhints.io) | Concise cheat sheets for programming languages, frameworks, Git, Docker, SQL, and developer tools. | Reference |
-| [Docker CLI Cheat Sheet](https://docs.docker.com/get-started/docker_cheatsheet.pdf) | Official Docker quick reference covering the most common Docker CLI commands and workflows. | Reference |
+| [Docker CLI Cheat Sheet](https://www.docker.com/resources/cli-cheat-sheet) | Official Docker quick reference covering the most common Docker CLI commands and workflows. | Reference |
 | [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) | Official GitHub one-page reference covering essential Git commands and workflows. | Reference |
 | [HTTP Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) | MDN reference explaining all standard HTTP response status codes with definitions and usage. | Reference |
 | [Linux Command Library](https://linuxcommandlibrary.com) | Searchable reference for Linux commands, options, examples, and manual pages. | Reference |
@@ -709,7 +709,7 @@ Generated files are never edited by hand. `make generate` is deterministic, and 
 | [Glassdoor](https://www.glassdoor.com) | Job platform with internship listings, company reviews, salary data, and interview insights. | Internship |
 | [Handshake](https://joinhandshake.com) | University-focused career platform connecting students with internships and entry-level roles. | Internship |
 | [Indeed](https://www.indeed.com) | Global job board with internship listings across technology, finance, government, and startups. | Internship |
-| [Job Bank Canada](https://www.jobbank.gc.ca) | Government of Canada job board with student, co-op, and internship opportunities. | Internship |
+| [Job Bank Canada](https://www.jobbank.gc.ca/home) | Government of Canada job board with student, co-op, and internship opportunities. | Internship |
 | [Levels.fyi Jobs](https://www.levels.fyi/jobs) | Technology job board featuring internships with compensation data and software company roles. | Internship |
 | [LinkedIn Jobs](https://www.linkedin.com/jobs) | Professional network and job platform with internship listings across technology fields. | Internship |
 | [Simplify Jobs](https://simplify.jobs) | Internship and early-career job platform with resume tools, tracking, and curated tech roles. | Internship |
